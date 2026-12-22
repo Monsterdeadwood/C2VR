@@ -1,4 +1,8 @@
 > [!IMPORTANT]
+> **[Download the x64 preview](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_X64_Preview_20261222.zip)** · **[Download Classic DX11 R42](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [Release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-preview-20261222)
+>
+> The x64 preview uses Crysis 2 Classic and the Mod SDK 1.1 x64 components. Use the R42 ZIP for the Classic DX11 path.
+>
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Crysis 2 thread](https://discord.com/channels/747967102895390741/1565752656134144040)**
