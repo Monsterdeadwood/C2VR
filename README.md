@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **[Download the x64 preview](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_X64_Preview_20261222.zip)** · **[Download Classic DX11 R42](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [Release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-preview-20261222)
+> **[Download x64 R9.10 for Windows](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.10/Crysis2VR-R9.10.exe)** · **[Classic DX11 R42 ZIP](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [R9.10 release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-r9.10)
 >
-> The x64 preview uses Crysis 2 Classic and the Mod SDK 1.1 x64 components. Use the R42 ZIP for the Classic DX11 path.
+> R9.10 updates the x64 stereo renderer and magnified scope. The launcher can prepare the SDK 1.1 components automatically.
 >
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Crysis 2 thread](https://discord.com/channels/747967102895390741/1565752656134144040)**
 >
-> Download the mod from the Crysis 2 thread and share feedback there.
+> Share feedback in the Crysis 2 thread. Please include the build and headset you used.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Crysis 2: VRevamp" width="790">
@@ -47,9 +47,9 @@ Use your free hand to interact with a mounted gun. Hold the interact trigger to 
 
 ## Installation
 
-1. Install the original **Crysis 2** on PC.
-2. **Put the mod archive next to `Crysis2.exe`** in `bin32`. Extract the entire archive one level up, into the main Crysis 2 folder. The extracted mod folder should sit beside `bin32`.
-3. Connect your PC VR headset, select your OpenXR runtime, and run **`RUN.bat`** from the extracted mod folder.
+1. Install **Crysis 2 Classic 1.9** on PC, connect your headset and start OpenXR.
+2. **x64 R9.10** — Open **Crysis2VR-R9.10.exe**. If the launcher cannot find the game, choose the installation under **Game & connection**.
+3. **Classic DX11 R42** — If you chose the older ZIP, extract the full mod folder beside `bin32` and open **RUN.bat**.
 
 <a name="screenshots"></a>
 
