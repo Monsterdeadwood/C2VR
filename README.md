@@ -1,7 +1,9 @@
 > [!IMPORTANT]
-> **[Download x64 R9.10 for Windows](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.10/Crysis2VR-R9.10.exe)** · **[Classic DX11 R42 ZIP](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [R9.10 release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-r9.10)
+> **[Download x64 R9.18 for Windows](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.18/Crysis2VR-R9.18.exe)** · **[Classic DX11 R42 ZIP](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [R9.18 release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-r9.18)
 >
-> R9.10 updates the x64 stereo renderer and magnified scope. The launcher can prepare the SDK 1.1 components automatically.
+> R9.18 adds a radar you can see in both eyes, a fixed screen for cutscenes and a way to grab ammo without putting your weapon away.
+>
+> **Internet required for x64.** The launcher checks GitHub before play. If the check or update verification fails, the game stays closed. If you have R9.10, download the new EXE once.
 >
 > **DOWNLOAD & DISCUSSION**
 >
@@ -47,9 +49,26 @@ Use your free hand to interact with a mounted gun. Hold the interact trigger to 
 
 ## Installation
 
-1. Install **Crysis 2 Classic 1.9** on PC, connect your headset and start OpenXR.
-2. **x64 R9.10** — Open **Crysis2VR-R9.10.exe**. If the launcher cannot find the game, choose the installation under **Game & connection**.
-3. **Classic DX11 R42** — If you chose the older ZIP, extract the full mod folder beside `bin32` and open **RUN.bat**.
+You need **Crysis 2 Classic 1.9** on Windows, a connected headset and an active PC OpenXR runtime.
+
+### [Download the x64 R9.18 launcher](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.18/Crysis2VR-R9.18.exe)
+
+1. Open **Crysis2VR-R9.18.exe**. If the launcher cannot find the game, select its installation under **Game & connection**.
+2. Open **World** to set **Campaign Radar** and **Cutscenes**. The defaults are **VR HUD** and **Fixed screen**. Choose **Stereo** to keep live cutscenes in 3D.
+3. Press **Play VR**. The launcher can prepare the SDK 1.1 components automatically. The game starts in DirectX 11.
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/11b29281-d797-4d74-b5de-05ed757fa2a9"><img src="https://github.com/user-attachments/assets/11b29281-d797-4d74-b5de-05ed757fa2a9" alt="Crysis 2 VR R9.18 launcher showing World and Suit settings and the campaign radar in VR" width="790"></a>
+</p>
+
+**In the campaign**, look at a usable ammo crate and squeeze Grip with your free hand to resupply. You can keep your weapon in the other hand. Press the left menu button to recenter the menu screen.
+
+<details>
+<summary>Using the older Classic DX11 R42 ZIP</summary>
+
+Extract the full mod folder beside `bin32` and open **RUN.bat**.
+
+</details>
 
 <a name="screenshots"></a>
 
