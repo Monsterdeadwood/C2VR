@@ -1,7 +1,7 @@
 > [!IMPORTANT]
-> **[Download x64 R9.18 for Windows](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.18/Crysis2VR-R9.18.exe)** · **[Classic DX11 R42 ZIP](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [R9.18 release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-r9.18)
+> **[Download x64 R9.26 for Windows](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.26/Crysis2VR-R9.26.exe)** · **[Classic DX11 R42 ZIP](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [R9.26 release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-r9.26)
 >
-> R9.18 adds a radar you can see in both eyes, a fixed screen for cutscenes and a way to grab ammo without putting your weapon away.
+> R9.26 adds C4 pickup with either free hand in both **Telekinesis** and **By Hand**. Hold **B** to equip explosives and tap it again to switch back.
 >
 > **Internet required for x64.** The launcher checks GitHub before play. If the check or update verification fails, the game stays closed. If you have R9.10, download the new EXE once.
 >
@@ -51,9 +51,9 @@ Use your free hand to interact with a mounted gun. Hold the interact trigger to 
 
 You need **Crysis 2 Classic 1.9** on Windows, a connected headset and an active PC OpenXR runtime.
 
-### [Download the x64 R9.18 launcher](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.18/Crysis2VR-R9.18.exe)
+### [Download the x64 R9.26 launcher](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.26/Crysis2VR-R9.26.exe)
 
-1. Open **Crysis2VR-R9.18.exe**. If the launcher cannot find the game, select its installation under **Game & connection**.
+1. Open **Crysis2VR-R9.26.exe**. If the launcher cannot find the game, select its installation under **Game & connection**.
 2. Open **World** to set **Campaign Radar** and **Cutscenes**. The defaults are **VR HUD** and **Fixed screen**. Choose **Stereo** to keep live cutscenes in 3D.
 3. Press **Play VR**. The launcher can prepare the SDK 1.1 components automatically. The game starts in DirectX 11.
 
@@ -83,23 +83,30 @@ Extract the full mod folder beside `bin32` and open **RUN.bat**.
 
 ## Other VR mods
 
-More PCVR projects by MonsterDeadWood.
+[All projects by MonsterDeadWood](https://github.com/Monsterdeadwood?tab=repositories) · Each download opens the latest release for that game.
 
-| Game | What to look for |
-| --- | --- |
-| [Alone in the Dark (2008) VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR) | Tracked flashlight, item handling and stereo rendering. |
-| [American McGee’s Alice OpenXR](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR) | Wonderland in stereo and a stained-glass launcher for campaign presets. |
-| [Assassin’s Creed 1 VR](https://discord.com/channels/747967102895390741/1561892823492595742) | Altaïr’s movement, first-person views and cinematic experiments. |
-| [Battlefield 3 VRevamp](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp) | Campaign VR, tracked weapon handling and day/night testing. |
-| [Burnout Paradise Remastered VR](https://github.com/Monsterdeadwood/BUrnOutPvr) | Stereo driving, VR camera and controller input for steering and boost. |
-| [CS:GO Legacy VR](https://github.com/Monsterdeadwood/CSGOVR) | Windows launcher, bot matches, LAN play and tracked weapon handling. |
-| Counter-Strike: Source VR | Early research into stereo rendering and head tracking. Private project. |
-| Insurgency VR | Early PCVR research project. Private project. |
-| [Metro 2033 (2010) VR](https://github.com/Monsterdeadwood/Metro2033VR) | The original PC release with VR weapon and physics experiments. |
-| [Rainbow Six Siege VR](https://github.com/Monsterdeadwood/SiegeVR) | Shadow Legacy PCVR alpha with a Windows launcher, solo PvE and LAN testing. |
-| [Shadowrun (2007) VR](https://github.com/Monsterdeadwood/ShadowrunVR) | Experimental OpenXR stereo, tracked weapons and controller-driven buy menus. |
-| [Splinter Cell: Double Agent VR](https://github.com/Monsterdeadwood/DoubleAgentVR) | Original Xbox campaign, OpenXR and a launcher that imports your disc image. |
-| [Star Wars: The Force Unleashed II VR](https://github.com/Monsterdeadwood/TFU2VR) | Tracked lightsabers and Force-grab experiments. |
-| [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR) | Slow, stop and reverse time from the VR controllers. |
-| [Titanfall 1 VR](https://github.com/Monsterdeadwood/Titanfall1VR) | Pilot gameplay and Titan cockpits, using the R1Delta launcher. |
-| [You Are Empty VRedux](https://github.com/Monsterdeadwood/YouAreEmptyAEVR) | A rework of the original game with an OpenXR playtest and atmospheric changes. |
+| Game | What to try | Release |
+| --- | --- | --- |
+| [Alone in the Dark (2008) VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR) | Hand contact, doors and close combat in the GOG edition. | [Download](https://github.com/Monsterdeadwood/AloneInTheDark2008VR/releases/latest) |
+| [American McGee’s Alice OpenXR](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR) | Explore Wonderland in stereo with motion controls. | [Download](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR/releases/latest) |
+| [Assassin’s Creed VR](https://github.com/Monsterdeadwood/AC1VR) | The original campaign, first-person climbing and weapon handling. | [Download](https://github.com/Monsterdeadwood/AC1VR/releases/latest) |
+| [Assassin’s Creed II VR](https://github.com/Monsterdeadwood/AC2VR) | Climb the rooftops of Venice, swim and fight with tracked hands. | [Download](https://github.com/Monsterdeadwood/AC2VR/releases/latest) |
+| [Battlefield 3 VR · Campaign](https://github.com/Monsterdeadwood/BF3VR) | Play the single-player campaign with tracked weapons. | [Download](https://github.com/Monsterdeadwood/BF3VR/releases/latest) |
+| [Battlefield 3 VR · Multiplayer](https://github.com/Monsterdeadwood/BF3VR-PvP) | Host or join matches in Venice Unleashed. | [Download](https://github.com/Monsterdeadwood/BF3VR-PvP/releases/latest) |
+| [Battlefield 3 VRevamp](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp) | Choose between the campaign and multiplayer builds. | [Download](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/latest) |
+| [Burnout Paradise Remastered VR](https://github.com/Monsterdeadwood/BUrnOutPvr) | Cockpit view, steering and boost in Paradise City. | [Download](https://github.com/Monsterdeadwood/BUrnOutPvr/releases/latest) |
+| [Counter-Strike: Global Offensive VR](https://github.com/Monsterdeadwood/CSGOVR) | CS:GO Legacy with bots, weapon handling and private matches. | [Download](https://github.com/Monsterdeadwood/CSGOVR/releases/latest) |
+| [INSIDE VR](https://github.com/Monsterdeadwood/INSIDEVR) | A first-person perspective on Playdead’s world. | [Download](https://github.com/Monsterdeadwood/INSIDEVR/releases/latest) |
+| [LIMBO VR](https://github.com/Monsterdeadwood/LIMBOVR) | OpenXR and a portable launcher for the original PC game. | [Download](https://github.com/Monsterdeadwood/LIMBOVR/releases/latest) |
+| [Metro 2033 VR](https://github.com/Monsterdeadwood/Metro2033VR) | The original 2010 campaign with VR weapons and movement. | [Download](https://github.com/Monsterdeadwood/Metro2033VR/releases/latest) |
+| [MORDHAU VR](https://github.com/Monsterdeadwood/MordhauVR) | Practice melee combat with a bot on PC. | [Download](https://github.com/Monsterdeadwood/MordhauVR/releases/latest) |
+| [Rainbow Six Siege VR](https://github.com/Monsterdeadwood/SiegeVR) | Shadow Legacy with solo PvE and LAN PvE or PvP. | [Download](https://github.com/Monsterdeadwood/SiegeVR/releases/latest) |
+| [Rainbow Six Siege VR · Chimera](https://github.com/Monsterdeadwood/SiegeVR-Chimera) | A separate PC launcher for build 11726982 and an experimental Quest 3 helper. | [Download](https://github.com/Monsterdeadwood/SiegeVR-Chimera/releases/latest) |
+| [Rainbow Six Vegas VR](https://github.com/Monsterdeadwood/Vegas1VR) | Play the 2006 game’s Mexico missions with tracked controls. | [Download](https://github.com/Monsterdeadwood/Vegas1VR/releases/latest) |
+| [Shadowrun (2007) VR](https://github.com/Monsterdeadwood/ShadowrunVR) | Stereo rendering, tracked weapons and controller-driven buy menus. | [Download](https://github.com/Monsterdeadwood/ShadowrunVR/releases/latest) |
+| [Splinter Cell Double Agent VR · PC](https://github.com/Monsterdeadwood/DoubleAgentPCVR) | The GOG Next Gen campaign with first-person stealth and two-handed rifle control. | [Download](https://github.com/Monsterdeadwood/DoubleAgentPCVR/releases/latest) |
+| [Splinter Cell Double Agent VR · Xbox](https://github.com/Monsterdeadwood/DoubleAgentVR) | Play the original Xbox campaign on PC using your own disc image. | [Download](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/latest) |
+| [Star Wars: The Force Unleashed II VR](https://github.com/Monsterdeadwood/TFU2VR) | Tracked lightsabers and Force Grip. | [Download](https://github.com/Monsterdeadwood/TFU2VR/releases/latest) |
+| [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR) | Slow, stop and reverse time in the single-player campaign. | [Download](https://github.com/Monsterdeadwood/TimeShiftVR/releases/latest) |
+| [Titanfall 1 VR](https://github.com/Monsterdeadwood/Titanfall1VR) | Pilot movement and Titan cockpits using R1Delta. | [Download](https://github.com/Monsterdeadwood/Titanfall1VR/releases/latest) |
+| [You Are Empty VRedux](https://github.com/Monsterdeadwood/YouAreEmptyAEVR) | The original campaign with atmospheric changes and OpenXR support. | [Download](https://github.com/Monsterdeadwood/YouAreEmptyAEVR/releases/latest) |
