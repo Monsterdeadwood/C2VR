@@ -1,7 +1,7 @@
 > [!IMPORTANT]
-> **[Download x64 R9.26 for Windows](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.26/Crysis2VR-R9.26.exe)** · **[Classic DX11 R42 ZIP](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [R9.26 release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-r9.26)
+> **[Download x64 R9.28 for Windows](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.28/Crysis2VR-R9.28.exe)** · **[Classic DX11 R42 ZIP](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-preview-20261222/C2VR_R42.zip)** · [R9.28 release notes](https://github.com/Monsterdeadwood/C2VR/releases/tag/c2vr-x64-r9.28)
 >
-> R9.26 adds C4 pickup with either free hand in both **Telekinesis** and **By Hand**. Hold **B** to equip explosives and tap it again to switch back.
+> **R9.28** steadies two-handed aim and reduces recoil and vibration while you brace the weapon. Bring your free hand to the foregrip and squeeze **Grip**. Release it for one-handed aiming. The game can reuse the last complete stereo pair if the two eyes receive mismatched frames.
 >
 > **Internet required for x64.** The launcher checks GitHub before play. If the check or update verification fails, the game stays closed. If you have R9.10, download the new EXE once.
 >
@@ -51,9 +51,9 @@ Use your free hand to interact with a mounted gun. Hold the interact trigger to 
 
 You need **Crysis 2 Classic 1.9** on Windows, a connected headset and an active PC OpenXR runtime.
 
-### [Download the x64 R9.26 launcher](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.26/Crysis2VR-R9.26.exe)
+### [Download the x64 R9.28 launcher](https://github.com/Monsterdeadwood/C2VR/releases/download/c2vr-x64-r9.28/Crysis2VR-R9.28.exe)
 
-1. Open **Crysis2VR-R9.26.exe**. If the launcher cannot find the game, select its installation under **Game & connection**.
+1. Open **Crysis2VR-R9.28.exe**. If the launcher cannot find the game, select its installation under **Game & connection**.
 2. Open **World** to set **Campaign Radar** and **Cutscenes**. The defaults are **VR HUD** and **Fixed screen**. Choose **Stereo** to keep live cutscenes in 3D.
 3. Press **Play VR**. The launcher can prepare the SDK 1.1 components automatically. The game starts in DirectX 11.
 
